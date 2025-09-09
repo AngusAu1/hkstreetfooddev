@@ -1,0 +1,21 @@
+# 忽略 WordPress 核心檔案
+wp-admin/
+wp-includes/
+
+# 忽略 LocalWP 或系統檔案
+*.sql
+*.zip
+*.tar
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 忽略環境設定
+wp-config.php
+
+# Composer / Node / 其它不必要的檔案
+node_modules/
+vendor/
+
+# Logs
+*.log
